@@ -1,0 +1,1 @@
+export default function About(){return <main className="shell section"><div className="kicker">About</div><h1 className="section-title">Paula Freire</h1><p className="big-text">Graphic designer focused on communication systems, brand experiences, internal culture and digital products.</p></main>}

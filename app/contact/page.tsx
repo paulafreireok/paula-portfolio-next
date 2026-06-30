@@ -1,0 +1,1 @@
+export default function Contact(){return <main className="shell section"><div className="kicker">Contact</div><h1 className="section-title">Let’s talk</h1><p className="big-text">Replace this with your email, LinkedIn and portfolio contact links.</p></main>}
